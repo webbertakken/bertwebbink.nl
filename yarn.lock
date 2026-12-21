@@ -1928,10 +1928,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eloqnt/config@npm:^0.1.0, @eloqnt/config@npm:^0.1.1":
-  version: 0.1.1
-  resolution: "@eloqnt/config@npm:0.1.1"
-  checksum: 10/4d664685d78a114f6002a17acae5295f229140a4921951a89d07d89b7675dfcc4688c7fe13a4b71b0a089390857e0eba6b48a38d818c54629010f99f7a6e6c06
+"@eloqnt/config@npm:^0.1.0, @eloqnt/config@npm:^0.1.1, @eloqnt/config@npm:^0.1.2":
+  version: 0.1.2
+  resolution: "@eloqnt/config@npm:0.1.2"
+  checksum: 10/8297d528f92c4c63459da38a542d2d64ccd5ccf00d4ae0aab692268dc188f90dab527f01c6e7cc4889940c33ecd55599f98bad370e684988dc4d98dcd2c78608
   languageName: node
   linkType: hard
 
@@ -1945,12 +1945,19 @@ __metadata:
   linkType: hard
 
 "@eloqnt/format-po@npm:^0.1.1":
-  version: 0.1.1
-  resolution: "@eloqnt/format-po@npm:0.1.1"
+  version: 0.1.3
+  resolution: "@eloqnt/format-po@npm:0.1.3"
   dependencies:
-    "@eloqnt/config": "npm:^0.1.1"
-    po-parser: "npm:^2.2.0"
-  checksum: 10/c8d86e6b6952a1433c423cae49305d6dc293577dc9f1b5a6c651519619f7b11f8505053307e3f77d6e5e7f72a630a4c0bf5c175e131b3715d6d37a2a53ed6dab
+    "@eloqnt/config": "npm:^0.1.2"
+    "@eloqnt/po-parser": "npm:^2.2.1"
+  checksum: 10/d405f3a282984d1b76caed5a7e5f833fc9aaf9f46e00402d1592bbd7f6818518793d019bcd5c8cc1ab909003dbad4dcdb53950564c280d41ede1881cb51fdd51
+  languageName: node
+  linkType: hard
+
+"@eloqnt/po-parser@npm:^2.2.1":
+  version: 2.2.1
+  resolution: "@eloqnt/po-parser@npm:2.2.1"
+  checksum: 10/4aea583426f1d340e978f552f64c18a8f7d8a052bb251a880dd2a4d2ff203bb627f91060a55b3c4d7d389a701fca4e6484a70d85973f214381e16c6ee00d2c80
   languageName: node
   linkType: hard
 
@@ -11459,13 +11466,6 @@ __metadata:
   version: 8.0.0
   resolution: "pluralize@npm:8.0.0"
   checksum: 10/17877fdfdb7ddb3639ce257ad73a7c51a30a966091e40f56ea9f2f545b5727ce548d4928f8cb3ce38e7dc0c5150407d318af6a4ed0ea5265d378473b4c2c61ec
-  languageName: node
-  linkType: hard
-
-"po-parser@npm:^2.2.0":
-  version: 2.2.0
-  resolution: "po-parser@npm:2.2.0"
-  checksum: 10/5b3ed3eda2dd6be26f321510613cbb563771a50ab29280369cace65f446a8df3e4ff1ec486c7d33b414ffc1c8710bc408435ebf63391b0d9b59362876e069d55
   languageName: node
   linkType: hard
 
