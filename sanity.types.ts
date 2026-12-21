@@ -157,6 +157,44 @@ export type InternationalizedArrayString = Array<
   } & InternationalizedArrayStringValue
 >
 
+export type SanityReleaseMetadata = {
+  _type: 'sanity.releaseMetadata'
+  title?: string
+  description?: string
+  releaseType: 'asap' | 'scheduled' | 'undecided'
+  intendedPublishAt?: string
+  cardinality?: 'many' | 'one'
+}
+
+export type SystemRelease = {
+  _id: string
+  _type: 'system.release'
+  _createdAt: string
+  _updatedAt: string
+  _rev: string
+  name?: string
+  state?:
+    | 'active'
+    | 'archiving'
+    | 'unarchiving'
+    | 'archived'
+    | 'published'
+    | 'publishing'
+    | 'scheduled'
+    | 'scheduling'
+  error?: {
+    message?: string
+  }
+  publishAt?: string
+  publishedAt?: string
+  metadata?: SanityReleaseMetadata
+  finalDocumentStates?: Array<{
+    id?: string
+    _key: string
+  }>
+  userId?: string
+}
+
 export type InternationalizedArrayTextValue = {
   _type: 'internationalizedArrayTextValue'
   value?: string
@@ -740,6 +778,8 @@ export type AllSanitySchemaTypes =
   | Score
   | InternationalizedArrayText
   | InternationalizedArrayString
+  | SanityReleaseMetadata
+  | SystemRelease
   | InternationalizedArrayTextValue
   | InternationalizedArrayStringValue
   | TranslationMetadata
@@ -1075,7 +1115,7 @@ export type LandingStatsQueryResult = {
 // Variable: landingCitiesQuery
 // Query: *[_type == "organ" && language == $locale && defined(slug.current) && defined(location.city)]{    "city": location.city  }
 export type LandingCitiesQueryResult = Array<{
-  city: string | null
+  city: string
 }>
 
 // Source: sanity/lib/queries.ts
