@@ -50,7 +50,7 @@
     "@sanity/document-internationalization": "^6.1.1",
     "@sanity/icons": "^5.0.0",
     "@sanity/image-url": "^2",
-    "@sanity/language-filter": "^5.0.1",
+    "@sanity/language-filter": "^6.0.0",
     "@sanity/types": "^6.0.0",
     "@sanity/uuid": "^3.0.2",
     "@sanity/vision": "^6.0.0",
