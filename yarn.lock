@@ -4940,23 +4940,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/document-internationalization@npm:^6.1.1":
-  version: 6.3.0
-  resolution: "@sanity/document-internationalization@npm:6.3.0"
+"@sanity/document-internationalization@npm:^7.0.5":
+  version: 7.0.5
+  resolution: "@sanity/document-internationalization@npm:7.0.5"
   dependencies:
-    "@sanity/icons": "npm:^5.2.3"
-    "@sanity/mutator": "npm:^6.19.0"
-    "@sanity/ui": "npm:^4.4.10"
-    "@sanity/util": "npm:^6.19.0"
+    "@sanity/client": "npm:^8.18.0"
+    "@sanity/icons": "npm:^5.4.1"
+    "@sanity/mutator": "npm:^6.28.0 || ^7.0.0"
+    "@sanity/ui": "npm:^4.4.17"
+    "@sanity/util": "npm:^6.28.0 || ^7.0.0"
     "@sanity/uuid": "npm:^3.0.3"
     rxjs: "npm:^7.8.2"
-    sanity-plugin-utils: "npm:^2.0.23"
+    sanity-plugin-utils: "npm:^3.0.3"
   peerDependencies:
-    react: ^19.2
-    react-dom: ^19.2
-    sanity: ^5 || ^6.0.0-0
-    sanity-plugin-internationalized-array: ^5.3.10
-  checksum: 10/fbe53f7d6cd69cb10bed4250616396f44f794b27c4bf9a71a96f0568b9500fb0e8057461e00f951147b983bca7265c3cf4887f63bf29643926fd4d2bea849053
+    react: ^19.2.2
+    react-dom: ^19.2.2
+    sanity: ^6.27.0 || ^7.0.0-0
+    sanity-plugin-internationalized-array: ^6.0.5
+  checksum: 10/3d9e029f53d75b0a90dd53580d39949806d8e40290f9d5be341c4f0484f875c41bb30ff854aa9a99deb029bb7feb7ae2cd4e46c91ca2d89633a98d53ef046a95
   languageName: node
   linkType: hard
 
@@ -5013,7 +5014,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/image-url@npm:^2, @sanity/image-url@npm:^2.1.1, @sanity/image-url@npm:^2.2.0":
+"@sanity/image-url@npm:^2, @sanity/image-url@npm:^2.2.0":
   version: 2.2.0
   resolution: "@sanity/image-url@npm:2.2.0"
   dependencies:
@@ -5046,7 +5047,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/language-filter@npm:^6.0.0":
+"@sanity/language-filter@npm:^6.0.3":
   version: 6.0.3
   resolution: "@sanity/language-filter@npm:6.0.3"
   dependencies:
@@ -5140,7 +5141,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/mutator@npm:6.28.2, @sanity/mutator@npm:^6.19.0":
+"@sanity/mutator@npm:6.28.2":
   version: 6.28.2
   resolution: "@sanity/mutator@npm:6.28.2"
   dependencies:
@@ -5153,7 +5154,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/mutator@npm:^6.23.0 || ^7.0.0":
+"@sanity/mutator@npm:^6.23.0 || ^7.0.0, @sanity/mutator@npm:^6.28.0 || ^7.0.0":
   version: 7.1.0
   resolution: "@sanity/mutator@npm:7.1.0"
   dependencies:
@@ -5455,7 +5456,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/util@npm:6.28.2, @sanity/util@npm:^6.15.0, @sanity/util@npm:^6.19.0":
+"@sanity/util@npm:6.28.2, @sanity/util@npm:^6.15.0":
   version: 6.28.2
   resolution: "@sanity/util@npm:6.28.2"
   dependencies:
@@ -7429,10 +7430,10 @@ __metadata:
   resolution: "bertwebbink.nl@workspace:."
   dependencies:
     "@sanity/client": "npm:^8.0.0"
-    "@sanity/document-internationalization": "npm:^6.1.1"
+    "@sanity/document-internationalization": "npm:^7.0.5"
     "@sanity/icons": "npm:^5.0.0"
     "@sanity/image-url": "npm:^2"
-    "@sanity/language-filter": "npm:^6.0.0"
+    "@sanity/language-filter": "npm:^6.0.3"
     "@sanity/types": "npm:^6.0.0"
     "@sanity/uuid": "npm:^3.0.2"
     "@sanity/vision": "npm:^6.0.0"
@@ -7467,7 +7468,7 @@ __metadata:
     react-dom: "npm:^19.2.5"
     sanity: "npm:^6.0.0"
     sanity-plugin-asset-source-unsplash: "npm:^7"
-    sanity-plugin-internationalized-array: "npm:^5.1.1"
+    sanity-plugin-internationalized-array: "npm:^6.0.5"
     sanity-plugin-media: "npm:^6.0.0"
     sonner: "npm:^2.0.0"
     styled-components: "npm:^6.1.13"
@@ -12444,24 +12445,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sanity-plugin-internationalized-array@npm:^5.1.1":
-  version: 5.3.10
-  resolution: "sanity-plugin-internationalized-array@npm:5.3.10"
+"sanity-plugin-internationalized-array@npm:^6.0.5":
+  version: 6.0.5
+  resolution: "sanity-plugin-internationalized-array@npm:6.0.5"
   dependencies:
-    "@sanity/icons": "npm:^5.2.3"
-    "@sanity/ui": "npm:^4.4.10"
-    "@sanity/util": "npm:^6.19.0"
+    "@sanity/icons": "npm:^5.4.1"
+    "@sanity/ui": "npm:^4.4.17"
+    "@sanity/util": "npm:^6.28.0 || ^7.0.0"
     lodash-es: "npm:^4.18.1"
   peerDependencies:
-    "@sanity/assist": ^6.3.0
-    "@sanity/language-filter": ^5.0.24
-    react: ^19.2
-    react-dom: ^19.2
-    sanity: ^5 || ^6.0.0-0
+    "@sanity/assist": ^7.0.4
+    "@sanity/language-filter": ^6.0.3
+    react: ^19.2.2
+    react-dom: ^19.2.2
+    sanity: ^6.27.0 || ^7.0.0-0
   peerDependenciesMeta:
     "@sanity/assist":
       optional: true
-  checksum: 10/12d93be48bcbaaf795be7c02df924b317b5931c7e695547bf42fefb8f3bc87d73641695f6f257380af1bd35fbc6cf3de8980f9c9c6d5634b7335f36023cb41a7
+  checksum: 10/0982ce028f2b4768a5762bb7b561b3db348105c84b4820c6b404a891e48f39698019948cf77cc8521c8e90c767fb7d3312fc3c36d200b649391ef3a82064e8d3
   languageName: node
   linkType: hard
 
@@ -12503,22 +12504,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sanity-plugin-utils@npm:^2.0.23":
-  version: 2.0.23
-  resolution: "sanity-plugin-utils@npm:2.0.23"
+"sanity-plugin-utils@npm:^3.0.3":
+  version: 3.0.3
+  resolution: "sanity-plugin-utils@npm:3.0.3"
   dependencies:
-    "@sanity/asset-utils": "npm:^2.3.0"
-    "@sanity/icons": "npm:^5.2.3"
-    "@sanity/image-url": "npm:^2.1.1"
-    "@sanity/ui": "npm:^4.4.10"
+    "@sanity/icons": "npm:^5.4.1"
+    "@sanity/image-url": "npm:^2.2.0"
+    "@sanity/ui": "npm:^4.4.17"
     dequal: "npm:^2.0.3"
     rxjs: "npm:^7.8.2"
   peerDependencies:
-    react: ^19.2
-    react-dom: ^19.2
-    sanity: ^5 || ^6.0.0-0
-    styled-components: ^6.1
-  checksum: 10/1dfdff97073368db30ecf5e63e472be8a8ead52a9e2ca1b05f7a4b4bd99f796d763dd21f636f8f49e9b3eee68819b3bfbfcdb088b82d48debef08ec3848bb430
+    react: ^19.2.2
+    react-dom: ^19.2.2
+    sanity: ^6.27.0 || ^7.0.0-0
+    styled-components: ^6.1.15
+  checksum: 10/7e7acef93c55923cccf791cf9826f142f35972e3ce75a3f9ba9062ad78328dc95467233b6184b228de542b98124c8d288db4b99be04782e1adcaf1b1f240b197
   languageName: node
   linkType: hard
 
