@@ -4971,15 +4971,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/client@npm:^8.0.0":
-  version: 8.16.0
-  resolution: "@sanity/client@npm:8.16.0"
+"@sanity/client@npm:^8.18.0":
+  version: 8.18.0
+  resolution: "@sanity/client@npm:8.18.0"
   dependencies:
     eventsource: "npm:^5.1.4"
     get-it: "npm:^9.7.0"
     obug: "npm:^3.0.0"
     rxjs: "npm:^7.8.2"
-  checksum: 10/1ca01c0cf7170e681a3ba9247b35dac7dff7808d0c27b7b8193fe769199560cc287b0bcccd8868c3a5af8dd0224296f8a6c79ccf7d3965bbf436a042848e2d24
+  checksum: 10/9a101606d2acb5e72b61280e7998144610bc20d1efd11f5af2d603b1f9e088ce20272c67b8f6e294db3e2ed08e8857677c0e64472e8ba343bc4edcfea5f6dba4
   languageName: node
   linkType: hard
 
@@ -7679,7 +7679,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "bertwebbink.nl@workspace:."
   dependencies:
-    "@sanity/client": "npm:^8.0.0"
+    "@sanity/client": "npm:^8.18.0"
     "@sanity/document-internationalization": "npm:^7.0.5"
     "@sanity/icons": "npm:^5.0.0"
     "@sanity/image-url": "npm:^2"
