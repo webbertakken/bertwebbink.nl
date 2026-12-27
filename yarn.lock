@@ -7467,7 +7467,7 @@ __metadata:
     react: "npm:^19.2.5"
     react-dom: "npm:^19.2.5"
     sanity: "npm:^6.0.0"
-    sanity-plugin-asset-source-unsplash: "npm:^7"
+    sanity-plugin-asset-source-unsplash: "npm:^8.0.0"
     sanity-plugin-internationalized-array: "npm:^6.0.5"
     sanity-plugin-media: "npm:^6.0.0"
     sonner: "npm:^2.0.0"
@@ -11927,7 +11927,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-photo-album@npm:^3.6.0":
+"react-photo-album@npm:^3.6.2":
   version: 3.6.2
   resolution: "react-photo-album@npm:3.6.2"
   peerDependencies:
@@ -12429,19 +12429,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sanity-plugin-asset-source-unsplash@npm:^7":
-  version: 7.0.31
-  resolution: "sanity-plugin-asset-source-unsplash@npm:7.0.31"
+"sanity-plugin-asset-source-unsplash@npm:^8.0.0":
+  version: 8.0.3
+  resolution: "sanity-plugin-asset-source-unsplash@npm:8.0.3"
   dependencies:
-    "@sanity/icons": "npm:^5.2.3"
-    "@sanity/ui": "npm:^4.4.10"
-    lodash-es: "npm:^4.18.1"
-    react-photo-album: "npm:^3.6.0"
+    "@sanity/icons": "npm:^5.4.1"
+    "@sanity/ui": "npm:^4.4.17"
+    react-photo-album: "npm:^3.6.2"
   peerDependencies:
-    react: ^19.2
-    sanity: ^5 || ^6.0.0-0
-    styled-components: ^6.1
-  checksum: 10/e768b1276ab7254f97050570e2718ad8ea16da13fa37fb9063a1d5ba04a44bf28f207036d4fb34691aeecb60bdeea2b8969d35010fa645968a0386845d515a49
+    react: ^19.2.2
+    sanity: ^6.27.0 || ^7.0.0-0
+    styled-components: ^6.1.15
+  checksum: 10/480ffe4c80b9a3637b23ce004e2c734761c42815d62f4f24a74f70e6cb08157d648b494fd81c5ec8c26453f2fc45b44386634c9a6b5831434f7e8b8cfbb39e81
   languageName: node
   linkType: hard
 
