@@ -155,16 +155,18 @@ Enable Visual Editing and Live Mode in your root layout.
 
 ```svelte
 <script lang="ts">
+  import { PUBLIC_SANITY_STUDIO_URL } from '$env/static/public'
   import { useLiveMode } from '@sanity/svelte-loader'
   import { enableVisualEditing } from '@sanity/visual-editing'
-  import { PUBLIC_SANITY_STUDIO_URL } from '$env/static/public'
   import { onMount } from 'svelte'
 
   onMount(() => enableVisualEditing())
 
-  onMount(() => useLiveMode({
-    studioUrl: PUBLIC_SANITY_STUDIO_URL
-  }))
+  onMount(() =>
+    useLiveMode({
+      studioUrl: PUBLIC_SANITY_STUDIO_URL,
+    }),
+  )
 </script>
 
 <slot />

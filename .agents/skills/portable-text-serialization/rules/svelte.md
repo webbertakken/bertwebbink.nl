@@ -16,12 +16,12 @@ npm install @portabletext/svelte
 
 ```svelte
 <script>
-  import {PortableText} from '@portabletext/svelte'
+  import { PortableText } from '@portabletext/svelte'
 
-  let {value} = $props()
+  let { value } = $props()
 </script>
 
-<PortableText {value} components={components} />
+<PortableText {value} {components} />
 ```
 
 ## Custom Components
@@ -34,8 +34,8 @@ content is passed via Svelte snippets.
 ```svelte
 <!-- Heading.svelte -->
 <script>
-  let {portableText, children} = $props()
-  const {value} = portableText
+  let { portableText, children } = $props()
+  const { value } = portableText
 </script>
 
 {#if value.style === 'h1'}
@@ -52,8 +52,8 @@ content is passed via Svelte snippets.
 ```svelte
 <!-- ImageBlock.svelte -->
 <script>
-  let {portableText} = $props()
-  const {value} = portableText
+  let { portableText } = $props()
+  const { value } = portableText
 </script>
 
 <figure>
@@ -69,8 +69,8 @@ content is passed via Svelte snippets.
 ```svelte
 <!-- Link.svelte -->
 <script>
-  let {portableText, children} = $props()
-  const {value} = portableText
+  let { portableText, children } = $props()
+  const { value } = portableText
   const href = value?.href || ''
 </script>
 
@@ -83,12 +83,12 @@ content is passed via Svelte snippets.
 
 ```svelte
 <script>
-  import {PortableText} from '@portabletext/svelte'
-  import ImageBlock from './ImageBlock.svelte'
+  import { PortableText } from '@portabletext/svelte'
   import CodeBlock from './CodeBlock.svelte'
+  import ImageBlock from './ImageBlock.svelte'
   import Link from './Link.svelte'
 
-  let {value} = $props()
+  let { value } = $props()
 
   const components = {
     types: {
@@ -99,7 +99,7 @@ content is passed via Svelte snippets.
       link: Link,
     },
     block: {
-      h1: ({children}) => `<h1>${children}</h1>`, // or use a component
+      h1: ({ children }) => `<h1>${children}</h1>`, // or use a component
     },
   }
 </script>
@@ -112,11 +112,7 @@ content is passed via Svelte snippets.
 Pass external data to all components via `context`:
 
 ```svelte
-<PortableText
-  {value}
-  {components}
-  context={{dataset: 'production', footnotes}}
-/>
+<PortableText {value} {components} context={{ dataset: 'production', footnotes }} />
 ```
 
 Access in components via `portableText.global.context`.

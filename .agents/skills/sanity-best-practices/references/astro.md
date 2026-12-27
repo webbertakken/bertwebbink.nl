@@ -48,14 +48,17 @@ Use `sanityClient` from `sanity:client` in the frontmatter of your `.astro` file
 
 ```astro
 ---
-import { sanityClient } from "sanity:client";
-import { defineQuery } from "groq";
+import { defineQuery } from 'groq'
+import { sanityClient } from 'sanity:client'
 
-const POSTS_QUERY = defineQuery(`*[_type == "post"]{title, slug}`);
-const posts = await sanityClient.fetch(POSTS_QUERY);
+const POSTS_QUERY = defineQuery(`*[_type == "post"]{title, slug}`)
+const posts = await sanityClient.fetch(POSTS_QUERY)
 ---
+
 <ul>
-  {posts.map(post => <li>{post.title}</li>)}
+  {posts.map((post) => (
+    <li>{post.title}</li>
+  ))}
 </ul>
 ```
 
@@ -80,9 +83,10 @@ Use `astro-portabletext` for rendering rich text.
 
 ```astro
 ---
-import { PortableText } from "astro-portabletext";
-const { body } = Astro.props;
+import { PortableText } from 'astro-portabletext'
+const { body } = Astro.props
 ---
+
 <div class="prose">
   <PortableText value={body} />
 </div>
