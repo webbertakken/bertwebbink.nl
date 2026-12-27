@@ -2157,6 +2157,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@floating-ui/core@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/core@npm:1.8.1"
+  dependencies:
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10/3c1af95ac3107f1c3caf295f398e59e2879ecf039f44a9974bdc688b472e1c278bdc817988a50d78c74e140dc84cdca78a69a8e9304823ab01d70f88f62cfe19
+  languageName: node
+  linkType: hard
+
 "@floating-ui/dom@npm:^1.0.1, @floating-ui/dom@npm:^1.8.0":
   version: 1.8.0
   resolution: "@floating-ui/dom@npm:1.8.0"
@@ -2164,6 +2173,28 @@ __metadata:
     "@floating-ui/core": "npm:^1.8.0"
     "@floating-ui/utils": "npm:^0.2.12"
   checksum: 10/2e7d75fb702875a62795dd8529569f27eff53167768d75476056d6bf824a1ba608177a8877ed9d728eadb5787b4bd07b043fb2c3125b7ad2505a398680b323c0
+  languageName: node
+  linkType: hard
+
+"@floating-ui/dom@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/dom@npm:1.8.1"
+  dependencies:
+    "@floating-ui/core": "npm:^1.8.1"
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10/94b65210e49957651d91414297c94f75771e46cb9999d8cca110bcc952d94a1903553185fe9a6fccbcba496f86af414145f4a713a1437ecc31e7b5e05e313123
+  languageName: node
+  linkType: hard
+
+"@floating-ui/react-dom@npm:^2.1.10":
+  version: 2.1.10
+  resolution: "@floating-ui/react-dom@npm:2.1.10"
+  dependencies:
+    "@floating-ui/dom": "npm:^1.8.1"
+  peerDependencies:
+    react: ">=16.8.0"
+    react-dom: ">=16.8.0"
+  checksum: 10/7ce1a90eba6f8cdc60a118d2cf3af98c17c1ed1518336c11426f968380ef22f0b09918e28455739151fb44fd854010fb002bdf6b33758bda4554027c7662e809
   languageName: node
   linkType: hard
 
@@ -2183,6 +2214,13 @@ __metadata:
   version: 0.2.12
   resolution: "@floating-ui/utils@npm:0.2.12"
   checksum: 10/ec4e176fb22d33d75df752c5acf82dcaacae40ed2d09c1a5015cb4081318fff20260db216678e952344b95f90c6b43214762b69eba7c51556ecd82c35a795cff
+  languageName: node
+  linkType: hard
+
+"@floating-ui/utils@npm:^0.2.13":
+  version: 0.2.13
+  resolution: "@floating-ui/utils@npm:0.2.13"
+  checksum: 10/3e850f2c661a8fd9c681bb7158c31a0b46a2b7ae9c826e58d59fe56980e671853aa89b31b1ea68efd7bcf1b18d4815147ea643818d8abf40a6feb0bc9d0a1720
   languageName: node
   linkType: hard
 
@@ -5396,6 +5434,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sanity/ui@npm:^4.4.17":
+  version: 4.4.17
+  resolution: "@sanity/ui@npm:4.4.17"
+  dependencies:
+    "@floating-ui/react-dom": "npm:^2.1.10"
+    "@sanity/color": "npm:^3.0.9"
+    "@sanity/icons": "npm:^5.4.1"
+    clsx: "npm:^2.1.1"
+    csstype: "npm:3.2.3"
+    motion: "npm:^15.0.3"
+    react-is: "npm:^19.3.1"
+    react-refractor: "npm:^4.0.0"
+    use-effect-event: "npm:^2.0.4"
+  peerDependencies:
+    react: ^19.2
+    react-dom: ^19.2
+    styled-components: ^6.1 || ^7.0.0-0
+  checksum: 10/a431f9c6e321bfb9993d3e0a706a02c3d0102ddee3e3537f8433a656a1f25e0526e16c38174c270a4d4e28ada7b87edd7851053c62d0cd89f1046d3c4b305345
+  languageName: node
+  linkType: hard
+
 "@sanity/util@npm:6.28.2, @sanity/util@npm:^6.15.0, @sanity/util@npm:^6.19.0":
   version: 6.28.2
   resolution: "@sanity/util@npm:6.28.2"
@@ -7408,7 +7467,7 @@ __metadata:
     react-dom: "npm:^19.2.5"
     sanity: "npm:^6.0.0"
     sanity-plugin-asset-source-unsplash: "npm:^7"
-    sanity-plugin-internationalized-array: "npm:^5.1.1"
+    sanity-plugin-internationalized-array: "npm:^6.0.0"
     sanity-plugin-media: "npm:^6.0.0"
     sonner: "npm:^2.0.0"
     styled-components: "npm:^6.1.13"
@@ -10612,7 +10671,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion@npm:^15.0.1":
+"motion@npm:^15.0.1, motion@npm:^15.0.3":
   version: 15.0.3
   resolution: "motion@npm:15.0.3"
   dependencies:
@@ -12375,24 +12434,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sanity-plugin-internationalized-array@npm:^5.1.1":
-  version: 5.3.10
-  resolution: "sanity-plugin-internationalized-array@npm:5.3.10"
+"sanity-plugin-internationalized-array@npm:^6.0.0":
+  version: 6.0.5
+  resolution: "sanity-plugin-internationalized-array@npm:6.0.5"
   dependencies:
-    "@sanity/icons": "npm:^5.2.3"
-    "@sanity/ui": "npm:^4.4.10"
-    "@sanity/util": "npm:^6.19.0"
+    "@sanity/icons": "npm:^5.4.1"
+    "@sanity/ui": "npm:^4.4.17"
+    "@sanity/util": "npm:^6.28.0 || ^7.0.0"
     lodash-es: "npm:^4.18.1"
   peerDependencies:
-    "@sanity/assist": ^6.3.0
-    "@sanity/language-filter": ^5.0.24
-    react: ^19.2
-    react-dom: ^19.2
-    sanity: ^5 || ^6.0.0-0
+    "@sanity/assist": ^7.0.4
+    "@sanity/language-filter": ^6.0.3
+    react: ^19.2.2
+    react-dom: ^19.2.2
+    sanity: ^6.27.0 || ^7.0.0-0
   peerDependenciesMeta:
     "@sanity/assist":
       optional: true
-  checksum: 10/12d93be48bcbaaf795be7c02df924b317b5931c7e695547bf42fefb8f3bc87d73641695f6f257380af1bd35fbc6cf3de8980f9c9c6d5634b7335f36023cb41a7
+  checksum: 10/0982ce028f2b4768a5762bb7b561b3db348105c84b4820c6b404a891e48f39698019948cf77cc8521c8e90c767fb7d3312fc3c36d200b649391ef3a82064e8d3
   languageName: node
   linkType: hard
 
